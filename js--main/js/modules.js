@@ -8,3 +8,4 @@ Math.random
 document.getElementById("greet").innerText = greet("Amira");
 
 
+
