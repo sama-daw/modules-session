@@ -5,6 +5,12 @@
       }, 2000);
     }
 
+    function example11(){
+      setTimeout(()=>{
+        alert("This will appear afer 2 seconds")
+      }, 2000)
+    }
+
     // Example 2
     function greet(name) {
       alert("Hello, " + name);

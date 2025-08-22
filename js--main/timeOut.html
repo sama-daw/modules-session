@@ -51,3 +51,43 @@ clearTimeout(timeoutId);
 <script src="js/timeOut.js"></script>
 </body>
 </html>
+
+
+
+
+
+<!-- external example -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="icon" href="data:,">
+
+</head>
+<body>
+  <h1 id="headrr"> Hello world</h1>
+  <button id="clearr">Clear the header</button>
+  <button id="cancelBtn"> don't remove</button>
+</body>
+<script>
+const clearHdr= document.getElementById("clearr");
+const head= document.getElementById("headrr");
+const cancell= document.getElementById("cancelBtn");
+let myTimeOut;
+function removeHeader(){
+    head.innerHTML=""
+  }
+clearHdr.addEventListener("click", ()=>{
+  myTimeOut= setTimeout(removeHeader, 4000);
+})
+function stopRemove(){
+    clearTimeout(myTimeOut)
+}
+cancell.addEventListener("click", ()=>{
+  stopRemove();
+})
+</script>
+</html> -->
+​
